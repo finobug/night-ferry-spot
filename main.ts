@@ -1,6 +1,7 @@
 // The Night Ferry — a spot-the-difference picture book (Node 22, standard library only).
-// The game is this directory's game/ folder: one static index.html, plain canvas, no
-// library and no network request. This program hands it in: it copies game/ and
+// The game is this directory's game/ folder: a static index.html shell plus three
+// plain scripts under game/src/ (helpers, scenes, game, loaded in order), plain canvas, no library
+// and no network request. This program hands it in: it copies game/ and
 // screenshots/ from beside this file to /output and writes /output/dossier.json, the
 // summary the judge reads, with the vendored make.fun library.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
